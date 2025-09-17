@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Reciclaje</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Comic+Relief:wght@400;700&display=swap" rel="stylesheet" />
+  <style>
+   body {
+  font-family: "Comic Relief", system-ui;
+  background-color: #d8f7cc;
+  color: #4a4a4a;
+  margin: 0;
+  padding: 0;
+  font-size: 15px; /* Más compacto en PC */
+}
+
+.banner {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 130px; /* Más bajo */
+  background: linear-gradient(90deg, #71a169, #a8d08d);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-weight: 800;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  text-align: center;
+  padding: 8px;
+}
+
+.banner h1 {
+  margin: 0;
+  font-size: 2rem; /* Más pequeño */
+}
+
+.banner h2 {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 400;
+}
+
+.contenido {
+  margin-top: 150px;
+  padding: 0 15px;
+  max-width: 850px; /* Menor ancho en PC */
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.contenedor,
+.contenedor-pequeno {
+  background-color: rgba(255, 255, 255, 0.9);
+  border-radius: 12px;
+  padding: 20px;
+  margin: 20px 0;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.08);
+  font-size: 0.95rem; /* Menor texto */
+  text-align: justify;
+}
+
+.contenedor-pequeno {
+  background-color: rgba(224, 21, 55, 0.15);
+  transition: transform 0.3s ease;
+}
+
+.contenedor-pequeno:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.contenedor-pequeno h2 {
+  font-size: 1.3rem;
+  color: #4a7543;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.contenedor-pequeno img {
+  display: block;
+  margin: 0 auto 18px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+dl dt {
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+dl dd {
+  margin-left: 18px;
+  margin-bottom: 8px;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .banner {
+    height: auto;
+    padding: 12px;
+    flex-direction: column;
+  }
+
+  .banner h1 {
+    font-size: 1.6rem;
+  }
+
+  .banner h2 {
+    font-size: 1rem;
+    margin-top: 8px;
+  }
+
+  .contenedor,
+  .contenedor-pequeno {
+    width: 100%;
+    font-size: 0.9rem;
+    padding: 18px;
+  }
+
+  .contenido {
+    padding: 0 12px;
+  }
+
+  .contenedor-pequeno h2 {
+    font-size: 1.2rem;
+  }
+}
+
+/* Celulares pequeños */
+@media (max-width: 480px) {
+  .banner h1 {
+    font-size: 1.4rem;
+  }
+
+  .banner h2 {
+    font-size: 0.9rem;
+  }
+
+  .contenedor,
+  .contenedor-pequeno {
+    padding: 14px;
+    font-size: 0.85rem;
+  }
+
+  dl dd {
+    margin-left: 10px;
+  }
+}
+
+  </style>
+</head>
+<body>
+
+
+  <div class="banner">
+    <div>
+      <h1>Transformando nuestro entorno</h1>
+      <h2>Educación para el reciclaje y cuidado comunitario</h2>
+    </div>
+  </div>
+
+
+  <div class="contenido">
+
+
+    <p class="contenedor">
+      La educación para el reciclaje y cuidado comunitario es fundamental para promover una cultura ambiental responsable. Implica concienciar sobre el manejo adecuado de residuos y el respeto a los recursos naturales. Estas prácticas ayudan a reducir la contaminación, preservan el equilibrio ecológico y fomentan comunidades saludables, un legado valioso para las futuras generaciones.
+    </p>
+
+
+    <div class="contenedor-pequeno">
+      <h2>¿Qué es el reciclaje?</h2>
+      <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiXfvJPPRw9SyjSfeOz7I9uS7SVgg0nwPi4WBN6w2o2aYUNkc7SygFVmO7rO0BqCxS7F18R5Fc1l-_d463dWfQUH1OdmqN5veO0sbdNd1CnBgohhQgDmZkXyc3H_DyT5NJnc2oPht3QISmM/s400/gomi_shigen.png" alt="Imagen educación" />
+      <p>
+        Reciclar consiste en transformar materiales usados para darles una segunda vida útil, evitando que terminen en vertederos o contaminando el medio ambiente. Se basa en la regla de las 3R: <b>Reducir</b> el consumo innecesario, <b>Reutilizar</b> objetos siempre que sea posible, y finalmente <b>Reciclar</b> adecuadamente, clasificando residuos como plásticos, papel, vidrio y orgánicos. Este proceso optimiza recursos, ahorra energía y ayuda a combatir el cambio climático.
+      </p>
+    </div>
+
+
+    <div class="contenedor-pequeno">
+  <h2>En el ámbito educativo</h2>
+  <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjvUXc59G5xs5lcem-QecG3dF-t_JIBFPovpjkcgB1pfYsOrNQ88r3X5ZclDXCgjIH5zatL1OkdMJMLobzh3xByL4e52vfASf0E0tFL_Wl6W3qPVq5ljiog3mnZi5O_-eTRTyJ-GjHyY4c/s800/school_chiritori_houki.png" alt="Imagen educación" />
+  <p>
+    La escuela es un espacio fundamental para sembrar las semillas del cambio ambiental en las nuevas generaciones. Integrar la educación ambiental en distintas áreas del currículo escolar empodera a niñas, niños y jóvenes para que sean guardianes responsables del planeta.
+  </p>
+  <dl>
+    <dt>Programas de "Escuela Limpia":</dt>
+    <dd>
+      Campañas para disminuir el uso de plásticos de un solo uso. Se fomentan prácticas como llevar botellas reutilizables, usar envases duraderos y separar los residuos adecuadamente en puntos de reciclaje instalados estratégicamente en el colegio.
+    </dd>
+    <dt>Educación ambiental integrada:</dt>
+    <dd>
+      El reciclaje y el cuidado del medio ambiente son temas transversales que se abordan en diversas asignaturas. Por ejemplo, en matemáticas se pueden calcular los beneficios del reciclaje, en literatura crear textos sobre la naturaleza, y en arte reutilizar materiales para proyectos creativos.
+    </dd>
+    <dt>Huertos y compostaje:</dt>
+    <dd>
+      Actividades prácticas donde los estudiantes cultivan plantas y aprenden a manejar residuos orgánicos mediante compostaje. Esto les permite comprender el ciclo natural de los residuos y su aprovechamiento como abono, fomentando un aprendizaje experiencial.
+    </dd>
+    <dt>Festivales y eventos limpios:</dt>
+    <dd>
+      Organización de ferias, festivales y eventos deportivos con cero plástico. Los estudiantes lideran estas iniciativas, creando puntos de reciclaje, educando a la comunidad y demostrando que la diversión puede combinarse con la sostenibilidad.
+    </dd>
+    <dt>Talleres y proyectos ecológicos:</dt>
+    <dd>
+      Desarrollo de talleres creativos de reciclaje, campañas de concienciación y proyectos de mejora del entorno escolar y comunitario para consolidar prácticas sostenibles y la participación activa de toda la comunidad educativa.
+    </dd>
+  </dl>
+</div>
+
+
+
+
+    <div class="contenedor-pequeno">
+      <h2>Principios del cuidado comunitario</h2>
+      <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh5ZzfBuKTuDvFaEHB_L2TYUbgCWdiN204NTmi_lYoMZIkJQD3qMi9mD0UbSqZ2jkdhCKoQ4C7-GN0I8lBjhF1fE9Euk5cgNd11FiFkwyCklTIkt9AAr_9Rmi4c20OXzzIFbhru5g9Oqrw/s180-c/recycle.png" alt="Imagen comunidad" />
+      <dl>
+        <dt>Las tres R: Reducir, Reutilizar y Reciclar</dt>
+        <dd>
+          La mejor forma de gestionar residuos es primero reducir el consumo y evitar productos con empaques innecesarios. La reutilización prolonga la vida útil de objetos y materiales, disminuyendo la basura generada. Finalmente, reciclar con la correcta separación ayuda a transformar residuos en nuevos productos.
+        </dd>
+        <dt>Participación activa</dt>
+        <dd>
+          El cuidado ambiental es tarea de todos. La participación en jornadas de limpieza, talleres y proyectos comunitarios fortalece el sentido de pertenencia y compromiso con el entorno.
+        </dd>
+        <dt>Decisiones informadas</dt>
+        <dd>
+          La educación constante y el acceso a información clara permiten a la comunidad tomar decisiones conscientes, fomentando un desarrollo sostenible y responsable.
+        </dd>
+      </dl>
+    </div>
+
+
+    <div class="contenedor-pequeno">
+      <h2>Los beneficios del Reciclaje</h2>
+      <p>
+        La educación para el reciclaje y el cuidado comunitario es la base para construir un futuro sostenible y saludable. Al fomentar desde temprana edad la conciencia ambiental y la responsabilidad en el manejo de residuos, se forma una cultura de respeto hacia nuestro entorno que trasciende generaciones. Esta educación no solo reduce la contaminación y conserva los recursos naturales, sino que también fortalece el tejido social al promover la participación activa de la comunidad en acciones colectivas. Es responsabilidad de todos, desde hogares, escuelas y espacios comunitarios, adoptar prácticas sostenibles que ayuden a proteger el planeta y garantizar un mejor bienestar para las futuras generaciones. Juntos, podemos marcar la diferencia y construir un mundo más limpio y equilibrado para todos.
+      </p>
+      <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVsC0SUGFPbUhbKYBJJmXaEPo1peUo8eUUp2eTwdoKwM-QJY-zsU2-ckT7MDDkr6IVocdSv52Vk5WysdVdd0IQO1TmWY2a8GPnqJGIcECPkG1CPktQSo-KT-TlI9xwe6GgGJpByCdfR_I/s800/earth_good.png" alt="Imagen comunidad" />
+    </div>
+
+
+    <p class="contenedor" style="text-align:center;">
+      La educación para el reciclaje y cuidado comunitario es clave para construir un futuro sostenible y equitativo. Cultivando desde niños el respeto por el medio ambiente y la responsabilidad social, podemos garantizar comunidades sanas y un planeta protegido para las próximas generaciones. ¡Sumémonos al cambio y cuidemos juntos nuestro hogar!
+    </p>
+  </div>
+
+
+</body>
+</html>
